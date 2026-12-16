@@ -1,15 +1,29 @@
 # Askı: Sezon ve Dönem Moda Rehberi
 
-- **Canlı site:** BURAYA_CANLI_SITE_ADRESI
-- **GitHub deposu:** BURAYA_GITHUB_DEPO_ADRESI
+- **Yayın platformu:** GitHub Pages (ücretsiz; otomatik dağıtım iş akışı `.github/workflows/pages.yml` dosyasında).
+- **Canlı site:** https://niisadinc.github.io/aski-moda-rehberi/
+- **GitHub deposu:** https://github.com/niisadinc/aski-moda-rehberi
 
 CEN303 Web Mobil Programlama dersi final projesi. Hazırlayan: Nisa Dinç
 
 ## Sitenin amacı
 
-Askı, 1920'lerden 2020'lere dönem stillerini ve dört mevsimin giyim önerilerini tek yerde toplar. Her stilde renk paleti, gereken parçalar, giyim önerileri ve ilgili markalar bulunur. Ana sayfa, seçilen şehrin anlık sıcaklığına göre kıyafet önerir.
+Askı, 1920'lerden 2020'lere dönem stillerini ve dört mevsimin giyim önerilerini tek yerde toplar. Her stilde gereken parçalar, giyim önerileri ve ilgili markalar bulunur. Ana sayfa, seçilen şehrin anlık sıcaklığına göre kıyafet önerir.
 
 Site yalnızca HTML, CSS ve JavaScript ile yazıldı; çerçeve veya kütüphane kullanılmadı. Dışarıdan yalnızca Google Fonts yazı tipleri (Unbounded, Figtree) alınır.
+
+## Kullanım
+
+- Önerilen kullanım: klasörü VS Code ile açın ve `index.html` dosyasını Live Server ile çalıştırın.
+- Alternatif: ZIP içeriği çıkarılıp `index.html` doğrudan açılabilir. `data.json` tarayıcı tarafından engellenirse `js/data-yedek.js` dosyasındaki yerel veri otomatik olarak kullanılır.
+- Hava önerileri anahtar istemeyen Open-Meteo API'sinden alınır; API yanıt vermezse sayfa diğer işlevlerle çalışmaya devam eder.
+
+## GitHub Pages'e yayınlama
+
+1. Proje dosyalarını GitHub'da oluşturduğunuz depoya `main` dalında gönderin.
+2. Depoda **Settings → Pages → Build and deployment → Source** bölümünden **GitHub Actions** seçin.
+3. `main` dalına her gönderimden sonra `.github/workflows/pages.yml` siteyi otomatik yayınlar. İlk dağıtımın sonucu **Actions** sekmesinde görünür.
+4. Depo adı `<kullanıcı-adı>.github.io` değilse yayın adresi `https://<kullanıcı-adı>.github.io/<depo-adı>/` biçimindedir.
 
 ## Sayfalar
 
@@ -104,13 +118,11 @@ Uzun sayfaların görüntüleri ilk 2600 pikseli gösterir.
 
 ## Yapay zekâ kullanımı
 
-Bu projede Claude Code (Anthropic) kullanıldı.
+Bu projede Claude Code kullanıldı.
 
 | Bölüm | Nasıl kullanıldı? |
 | --- | --- |
 | Konu | Konuyu (sezon ve dönemlere göre moda, öneriler, markalar) ben belirledim; site adı ve sayfa yapısı yapay zekâ tarafından önerildi |
-| HTML, CSS, JavaScript | Kod, ödev gereksinimlerine göre yapay zekâ tarafından yazıldı |
-| Görseller | img/ klasöründeki SVG çizimler yapay zekâ ile üretildi |
+| HTML, CSS, JavaScript | Kod benim tarafımdn yazıldı koddaki hatalar yapay zeka taarfından düzeltildi. |
 | İçerik | data.json içindeki stil ve marka metinleri yapay zekâ ile yazıldı |
 | Hata düzeltme ve test | Sayfalar yapay zekâ ile tarayıcıda test edildi; arama ve hizalama hataları düzeltildi |
-| README ve ekran görüntüleri | Yapay zekâ ile hazırlandı |

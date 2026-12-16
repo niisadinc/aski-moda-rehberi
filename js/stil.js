@@ -16,32 +16,6 @@ function maddeListesiOlustur(maddeler) {
   return liste;
 }
 
-function renkDugmesiOlustur(renk) {
-  const dugme = ogeOlustur('button', 'renk');
-  dugme.type = 'button';
-  dugme.title = `${renk.kod} kodunu kopyala`;
-  dugme.style.setProperty('--renk', renk.kod);
-  const metin = ogeOlustur('span', '', renk.ad);
-  dugme.append(metin);
-
-  dugme.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(renk.kod);
-      metin.textContent = 'Kopyalandı';
-    } catch (hata) {
-      metin.textContent = renk.kod; // Pano kapalıysa kod ekranda gösterilir
-    }
-    setTimeout(() => { metin.textContent = renk.ad; }, 1800);
-  });
-  return dugme;
-}
-
-function paletOlustur(renkler) {
-  const palet = ogeOlustur('div', 'palet');
-  palet.append(...renkler.map(renkDugmesiOlustur));
-  return palet;
-}
-
 function markaBaglantilariOlustur(markaIdleri, markalar) {
   const liste = ogeOlustur('div', 'marka-stiller');
   markaIdleri.forEach((id) => {
@@ -71,7 +45,6 @@ function ayrintiyiCiz(stil, veri) {
   metin.append(
     giris,
     favoriDugmesiOlustur(stil),
-    bolumOlustur('Renkler', paletOlustur(stil.renkler)),
     bolumOlustur('Gereken parçalar', maddeListesiOlustur(stil.parcalar)),
     bolumOlustur(oneriBasligi, maddeListesiOlustur(stil.oneriler)),
     bolumOlustur('Markalar', markaBaglantilariOlustur(stil.markalar, veri.markalar))

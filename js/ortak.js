@@ -44,6 +44,8 @@ function gorselOlustur(stil) {
   const gorsel = ogeOlustur('img');
   gorsel.src = stil.gorsel;
   gorsel.alt = stil.alt;
+  gorsel.loading = 'lazy';
+  gorsel.decoding = 'async';
   gorsel.width = 300;
   gorsel.height = 400;
   return gorsel;
@@ -85,6 +87,10 @@ async function modaVerisiniGetir(durumOgesi) {
     durumGoster(durumOgesi, '');
     return veri;
   } catch (hata) {
+    if (typeof MODA_YEDEK_VERISI !== 'undefined') {
+      durumGoster(durumOgesi, '');
+      return MODA_YEDEK_VERISI;
+    }
     const aciklama = location.protocol === 'file:'
       ? 'Veriler yüklenemedi. Dosya doğrudan açıldığında tarayıcı data.json’u engeller; siteyi VS Code Live Server ile aç.'
       : 'Veriler yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.';

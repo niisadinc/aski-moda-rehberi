@@ -20,7 +20,6 @@ function aramaMetniEkle(stil, markaAdlari) {
   const parcalar = [
     stil.ad, stil.ozet, stil.aciklama, gruplar.get(stil.grup).ad,
     ...stil.parcalar,
-    ...stil.renkler.map((renk) => renk.ad),
     ...stil.markalar.map((id) => markaAdlari.get(id))
   ];
   return { ...stil, aranacakKelimeler: aramaMetni(parcalar.join(' ')).split(/[^a-z0-9]+/) };
