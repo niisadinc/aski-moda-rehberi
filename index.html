@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Askı | Sezon ve dönem moda rehberi</title>
+  <meta name="description" content="1920’lerden bugüne dönem stilleri, dört mevsim için kombin önerileri ve markalar.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Unbounded:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/anasayfa.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="site-ust">
+    <div class="kapsayici site-ust-ic">
+      <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">Askı</a>
+      <button type="button" class="menu-dugmesi" id="menu-dugmesi" aria-expanded="false" aria-controls="ana-menu">Menü</button>
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ana sayfa</a></li>
+          <li><a href="stiller.html">Stiller</a></li>
+          <li><a href="markalar.html">Markalar</a></li>
+          <li><a href="iletisim.html">Öneri gönder</a></li>
+        </ul>
+        <button type="button" class="dugme tema-dugmesi" id="tema-dugmesi">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="giris" aria-labelledby="giris-baslik">
+      <div class="kapsayici giris-metin">
+        <h1 id="giris-baslik">Her dönemin bir askısı var</h1>
+        <p>1920’lerin püskülünden bugünün bol pantolonuna uzan, beğendiğini bu mevsime uyarla.</p>
+      </div>
+      <div class="ray" id="donem-rayi" tabindex="0" role="region" aria-label="Dönem kıyafetleri, yana kaydırılabilir"></div>
+      <p class="durum kapsayici" id="ray-durumu" role="status"></p>
+    </section>
+
+    <section class="kapsayici bolum" aria-labelledby="hava-baslik">
+      <div class="hava">
+        <div class="hava-secim">
+          <h2 id="hava-baslik">Bugün ne giysem?</h2>
+          <p>Şehrini seç, şu anki sıcaklığa göre önerelim.</p>
+          <label for="sehir">Şehir</label>
+          <select id="sehir"></select>
+          <p class="hava-sonuc" id="hava-sonucu" role="status"></p>
+          <button type="button" class="dugme gizli" id="hava-tekrar">Tekrar dene</button>
+        </div>
+        <div class="hava-oneriler" id="hava-onerileri"></div>
+      </div>
+    </section>
+
+    <section class="kapsayici bolum" aria-labelledby="sezon-baslik">
+      <div class="bolum-ust">
+        <div>
+          <h2 id="sezon-baslik">Sezonun stilleri</h2>
+          <p id="sezon-notu"></p>
+        </div>
+        <div class="filtreler" id="sezon-dugmeleri" role="group" aria-label="Sezon seç"></div>
+      </div>
+      <div class="kart-izgara iki" id="sezon-kartlari"></div>
+      <p class="bolum-alt"><a class="dugme dolu" href="stiller.html">Tüm stillere bak</a></p>
+    </section>
+    <noscript><p class="kapsayici">Bu site içeriğini JavaScript ile yükler. Lütfen tarayıcında JavaScript’i aç.</p></noscript>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici">
+      <p><strong>Askı</strong>, CEN303 Web Mobil Programlama dersi final projesidir. Markalarla bir bağı yoktur.</p>
+      <p>Hava durumu: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

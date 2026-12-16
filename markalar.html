@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markalar | Askı</title>
+  <meta name="description" content="Sezon ve dönem stillerini şekillendiren moda markaları.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Unbounded:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/markalar.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="site-ust">
+    <div class="kapsayici site-ust-ic">
+      <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">Askı</a>
+      <button type="button" class="menu-dugmesi" id="menu-dugmesi" aria-expanded="false" aria-controls="ana-menu">Menü</button>
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="stiller.html">Stiller</a></li>
+          <li><a href="markalar.html" aria-current="page">Markalar</a></li>
+          <li><a href="iletisim.html">Öneri gönder</a></li>
+        </ul>
+        <button type="button" class="dugme tema-dugmesi" id="tema-dugmesi">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kapsayici sayfa-ust">
+      <h1>Markalar</h1>
+      <p>Bu stilleri başlatan ya da bugün hâlâ iyi yapan isimler.</p>
+    </section>
+    <section class="kapsayici" aria-label="Arama ve filtreler">
+      <div class="arac-cubugu">
+        <div class="alan">
+          <label for="marka-arama">Ara</label>
+          <input type="search" id="marka-arama" placeholder="Marka adı" autocomplete="off">
+        </div>
+        <div class="alan">
+          <label for="ulke">Ülke</label>
+          <select id="ulke"><option value="">Tüm ülkeler</option></select>
+        </div>
+        <div class="alan">
+          <label for="segment">Segment</label>
+          <select id="segment"><option value="">Tüm segmentler</option></select>
+        </div>
+      </div>
+      <p class="durum" id="marka-durumu" role="status"></p>
+    </section>
+    <section class="kapsayici bolum-dar" aria-label="Marka listesi">
+      <div class="marka-izgara" id="marka-listesi"></div>
+    </section>
+    <noscript><p class="kapsayici">Bu site içeriğini JavaScript ile yükler. Lütfen tarayıcında JavaScript’i aç.</p></noscript>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici">
+      <p><strong>Askı</strong>, CEN303 Web Mobil Programlama dersi final projesidir. Markalarla bir bağı yoktur.</p>
+      <p>Hava durumu: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

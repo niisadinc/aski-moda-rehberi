@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stil ayrıntısı | Askı</title>
+  <meta name="description" content="Stilin hikâyesi, renk paleti, parçaları, öneriler ve markalar.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Unbounded:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/stil.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="site-ust">
+    <div class="kapsayici site-ust-ic">
+      <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">Askı</a>
+      <button type="button" class="menu-dugmesi" id="menu-dugmesi" aria-expanded="false" aria-controls="ana-menu">Menü</button>
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="stiller.html" aria-current="page">Stiller</a></li>
+          <li><a href="markalar.html">Markalar</a></li>
+          <li><a href="iletisim.html">Öneri gönder</a></li>
+        </ul>
+        <button type="button" class="dugme tema-dugmesi" id="tema-dugmesi">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div class="kapsayici sayfa-ust"><a class="geri" href="stiller.html">← Tüm stiller</a></div>
+    <p class="durum kapsayici" id="stil-durumu" role="status"></p>
+    <article class="kapsayici ayrinti" id="stil-ayrintisi"></article>
+    <nav class="kapsayici komsular" id="komsu-stiller" aria-label="Önceki ve sonraki stil"></nav>
+    <noscript><p class="kapsayici">Bu site içeriğini JavaScript ile yükler. Lütfen tarayıcında JavaScript’i aç.</p></noscript>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici">
+      <p><strong>Askı</strong>, CEN303 Web Mobil Programlama dersi final projesidir. Markalarla bir bağı yoktur.</p>
+      <p>Hava durumu: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

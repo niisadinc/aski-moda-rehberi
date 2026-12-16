@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stiller | Askı</title>
+  <meta name="description" content="Sezonlara ve dönemlere göre moda stillerini ara, filtrele ve favorilerine ekle.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Unbounded:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/stiller.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="site-ust">
+    <div class="kapsayici site-ust-ic">
+      <a class="logo" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">Askı</a>
+      <button type="button" class="menu-dugmesi" id="menu-dugmesi" aria-expanded="false" aria-controls="ana-menu">Menü</button>
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="stiller.html" aria-current="page">Stiller</a></li>
+          <li><a href="markalar.html">Markalar</a></li>
+          <li><a href="iletisim.html">Öneri gönder</a></li>
+        </ul>
+        <button type="button" class="dugme tema-dugmesi" id="tema-dugmesi">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kapsayici sayfa-ust">
+      <h1>Stiller</h1>
+      <p>Mevsim ya da dönem seç, parça veya marka adıyla ara.</p>
+    </section>
+    <section class="kapsayici" aria-label="Arama ve filtreler">
+      <div class="arac-cubugu">
+        <div class="alan">
+          <label for="arama">Ara</label>
+          <input type="search" id="arama" placeholder="Örneğin: kot, puantiye, Mavi" autocomplete="off">
+        </div>
+        <div class="alan">
+          <label for="siralama">Sırala</label>
+          <select id="siralama">
+            <option value="varsayilan">Sezon, sonra dönem</option>
+            <option value="yeni">Yeniden eskiye</option>
+            <option value="ad">Ada göre (A–Z)</option>
+          </select>
+        </div>
+        <button type="button" class="dugme" id="favori-filtresi" aria-pressed="false">Favorilerim (<span id="favori-sayisi">0</span>)</button>
+      </div>
+      <div class="filtreler" id="grup-filtreleri" role="group" aria-label="Sezon veya dönem"></div>
+      <p class="durum" id="liste-durumu" role="status"></p>
+    </section>
+    <section class="kapsayici bolum-dar" aria-labelledby="liste-baslik">
+      <h2 class="yalniz-okuyucu" id="liste-baslik">Stil listesi</h2>
+      <div class="kart-izgara" id="stil-listesi"></div>
+    </section>
+    <noscript><p class="kapsayici">Bu site içeriğini JavaScript ile yükler. Lütfen tarayıcında JavaScript’i aç.</p></noscript>
+  </main>
+
+  <footer class="site-alt">
+    <div class="kapsayici">
+      <p><strong>Askı</strong>, CEN303 Web Mobil Programlama dersi final projesidir. Markalarla bir bağı yoktur.</p>
+      <p>Hava durumu: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </div>
+  </footer>
+</body>
+</html>
