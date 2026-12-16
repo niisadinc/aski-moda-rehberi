@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img">
+<title>Renk bloklu mini elbise</title>
+<path d="M150 62V42c0-9 14-9 14-22a14 14 0 1 0-28 0" fill="none" stroke="#4A4550" stroke-width="5" stroke-linecap="round"/><path d="M150 60 76 94h148Z" fill="none" stroke="#4A4550" stroke-width="6" stroke-linejoin="round"/>
+<defs><clipPath id="m"><path d="M112 70 84 84 100 130 84 310H216L200 130 216 84 188 70Q150 100 112 70Z"/></clipPath></defs><g clip-path="url(#m)"><path fill="#FFFDF5" d="M70 60h160v260H70z"/><path fill="#E23B2E" d="M128 60h110v118H128z"/><path fill="#2456C7" d="M70 246h58v70H70z"/><path fill="#F5C52B" d="M182 246h50v70h-50z"/><path d="M128 60V320M70 178H230M70 246H230M182 246V320" stroke="#15151A" stroke-width="8"/></g><path d="M112 70 84 84 100 130 84 310H216L200 130 216 84 188 70Q150 100 112 70Z" fill="none" stroke="#15151A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</svg>
