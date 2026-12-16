@@ -67,13 +67,19 @@ function sicakligaUygunStiller(stiller, sicaklik) {
     .slice(0, 2);
 }
 
+// İlk üç parçayı tek cümle gibi yazar: "Uzun yün kaban, kalın örgü atkı, ..."
+function parcaOzeti(parcalar) {
+  const [ilk, ...digerleri] = parcalar.slice(0, 3);
+  return [ilk, ...digerleri.map((parca) => parca.toLocaleLowerCase('tr'))].join(', ');
+}
+
 function havaOnerisiOlustur(stil) {
   const oneri = baglantiOlustur(stilAdresi(stil), undefined, 'hava-oneri');
   oneri.style.setProperty('--kart-rengi', stil.zemin);
   const metin = ogeOlustur('div');
   metin.append(
     ogeOlustur('strong', '', stil.ad),
-    ogeOlustur('span', '', stil.parcalar.slice(0, 3).join(', '))
+    ogeOlustur('span', '', parcaOzeti(stil.parcalar))
   );
   oneri.append(gorselOlustur(stil), metin);
   return oneri;

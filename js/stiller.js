@@ -14,7 +14,8 @@ const secim = { grup: 'tumu', yalnizFavoriler: false };
 let gruplar = new Map();
 let stiller = [];
 
-// Her stil için arama yapılacak metni bir kez hazırlar.
+// Her stil için aranacak kelimeleri bir kez hazırlar. Arama kelime başına göre
+// yapılır; yoksa "kis" yazınca "çekiş" gibi ilgisiz kelimeler de bulunur.
 function aramaMetniEkle(stil, markaAdlari) {
   const parcalar = [
     stil.ad, stil.ozet, stil.aciklama, gruplar.get(stil.grup).ad,
@@ -22,7 +23,7 @@ function aramaMetniEkle(stil, markaAdlari) {
     ...stil.renkler.map((renk) => renk.ad),
     ...stil.markalar.map((id) => markaAdlari.get(id))
   ];
-  return { ...stil, aranacak: aramaMetni(parcalar.join(' ')) };
+  return { ...stil, aranacakKelimeler: aramaMetni(parcalar.join(' ')).split(/[^a-z0-9]+/) };
 }
 
 function grubaUyuyor(stil) {
@@ -32,13 +33,13 @@ function grubaUyuyor(stil) {
 }
 
 function filtreleVeSirala() {
-  const kelimeler = aramaMetni(aramaKutusu.value).split(/\s+/).filter(Boolean);
+  const kelimeler = aramaMetni(aramaKutusu.value).split(/[^a-z0-9]+/).filter(Boolean);
   const favoriler = favorileriOku();
 
   const sonuc = stiller.filter((stil) =>
     grubaUyuyor(stil)
     && (!secim.yalnizFavoriler || favoriler.includes(stil.id))
-    && kelimeler.every((kelime) => stil.aranacak.includes(kelime))
+    && kelimeler.every((kelime) => stil.aranacakKelimeler.some((aday) => aday.startsWith(kelime)))
   );
 
   if (siralamaSecimi.value === 'ad') {

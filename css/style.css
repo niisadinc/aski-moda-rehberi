@@ -219,6 +219,7 @@ input.gecersiz:not([type="checkbox"]), select.gecersiz, textarea.gecersiz { bord
 ::placeholder { color: var(--yazi-soluk); opacity: 1; }
 
 .arac-cubugu { display: grid; gap: 1rem; align-items: end; margin-bottom: 1rem; }
+.arac-cubugu input, .arac-cubugu select, .arac-cubugu .dugme { height: 48px; }
 .arac-cubugu + .filtreler { margin-bottom: 1.25rem; }
 
 /* 5. Ana sayfa */
@@ -237,7 +238,7 @@ input.gecersiz:not([type="checkbox"]), select.gecersiz, textarea.gecersiz { bord
 .ray:empty { min-height: 260px; }
 
 .ray-parca {
-  flex: 1 0 150px;
+  flex: 1 0 138px;
   display: flex;
   flex-direction: column;
   align-items: center;
